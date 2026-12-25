@@ -32,6 +32,6 @@ There is no login yet, so the server only listens on this computer. Don't expose
 ## Roadmap
 
 1. Load log: form, list, edit, delete, CSV export (done)
-2. Graphs: revenue, CPM, top lanes, cargo, companies
+2. Graphs: revenue, CPM, top lanes, cargo, companies (done)
 3. Discord: login, `/logjob`, delivery posts, leaderboard
 4. Telemetry companion: log jobs automatically with `trucksim-telemetry`
